@@ -4,7 +4,7 @@ The NUnit Project editor is a graphical interface for editing [NUnit Test Projec
 
 This view consists of a common area and two tabs, as seen in the image below.
 
-![Screenshot of Property View](project-editor/images/generalTab.jpg)
+![Screenshot of Property View](images/generalTab.jpg)
 
 ### Common Area
 
@@ -87,7 +87,7 @@ The assemblies tab contains the list of assemblies that form part of this test p
 
 Note: Although the dialog shows the location of assemblies as absolute paths, they are always persisted in the NUnit project file as paths relative to the application base. This allows moving projects as a whole to a different directory location.
 
-![Screenshot of Assemblies Tab](project-editor/images/assembliesTab.jpg)
+![Screenshot of Assemblies Tab](images/assembliesTab.jpg)
 
 #### Add
 
@@ -105,6 +105,6 @@ This text box displays the full path to the selected assembly. You may edit the 
 
 This view simply displays the XML from the project file, as seen here. You may edit the XML directly.
 
-![Screenshot of XML View](project-editor/images/xmlView.jpg)
+![Screenshot of XML View](images/xmlView.jpg)
 
 **Note:** The XML editor is somewhat primitive. Errors in XML formatting are caught and an error message displayed. However, the values of attributes are not validated as they are in the property-based view and it is possible to create a project file, which NUnit is unable to load. Improvements, including intellisense and better error handling, are planned in future versions of the Project Editor.
