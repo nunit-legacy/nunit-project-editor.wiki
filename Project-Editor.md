@@ -1,4 +1,4 @@
-The NUnit Project editor is a graphical interface for editing [[NUnit Test Projects]]. The editor provides two main views of the project: a property-oriented view, and an xml view, which allows direct editing of the .nunit file.
+The NUnit Project editor is a graphical interface for editing [NUnit Test Projects](https://github.com/nunit/docs/wiki/NUnit-Test-Projects). The editor provides two main views of the project: a property-oriented view, and an xml view, which allows direct editing of the .nunit file.
 
 ## Property View
 
